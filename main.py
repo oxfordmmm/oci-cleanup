@@ -73,7 +73,7 @@ def list_bucket_objects(
         if should_list_versions:
             print(f"  {obj.name}  version={obj.version_id}  size={obj.size}")
         else:
-            print(f"  {obj.name}  size={obj.size}")
+            print(f"{obj.name}")
 
 
 @cli.command(name="clean-object-versions")
